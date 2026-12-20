@@ -14,7 +14,7 @@ export default function Header() {
   return (
     <header className="header">
       <a className="brand" href="#topo" aria-label="Vibe Trip Dakar — início">
-        <span className="brand-mark">V</span>
+        <img className="brand-logo" src="/images/logo-vibetripdakar.jpg" alt="Logo Vibe Trip Dakar" />
         <span className="brand-text">
           Vibe Trip <strong>Dakar</strong>
           <small>Barreirinhas · MA</small>

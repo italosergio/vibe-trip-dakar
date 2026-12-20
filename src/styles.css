@@ -217,3 +217,6 @@ h2 em, h1 em { color: var(--laranja); font-style: italic; }
   .footer-grid { grid-template-columns: 1fr; }
   .hero-content { padding-top: 7.5rem; }
 }
+
+.brand-logo{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #f59e0b}
+.footer-logo{width:220px;max-width:100%;border-radius:16px;margin-bottom:16px}

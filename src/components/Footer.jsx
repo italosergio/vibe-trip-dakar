@@ -5,6 +5,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="wrap footer-grid">
         <div>
+          <img className="footer-logo" src="/images/logo-vibetripdakar-wide.jpg" alt="Logo Vibe Trip Dakar" />
           <p className="brand-text brand-footer">
             Vibe Trip <strong>Dakar</strong>
             <small>Barreirinhas · MA</small>
