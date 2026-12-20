@@ -232,3 +232,15 @@ h2 em, h1 em { color: var(--laranja); font-style: italic; }
 
 .brand-logo{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #f59e0b}
 .footer-logo{width:220px;max-width:100%;border-radius:16px;margin-bottom:16px}
+
+/* botões esportivos laranja refletivos (20/12/2026) */
+.btn{position:relative;overflow:hidden;border-radius:12px;transform:skewX(-8deg);font-family:'Archivo',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:.04em;transition:transform .18s,box-shadow .25s}
+.btn>*{transform:skewX(8deg)}
+.btn::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.65) 50%,transparent 75%);transform:translateX(-130%);transition:transform .55s ease}
+.btn:hover::before{transform:translateX(130%)}
+.btn:hover{transform:skewX(-8deg) translateY(-3px)}
+.btn:active{transform:skewX(-8deg) scale(.96)}
+.btn-whats,.btn-primary{background:linear-gradient(120deg,#ff7a00,#ffb347,#ff7a00);background-size:200% 100%;animation:dakarFluxo 3.5s linear infinite;color:#1a0d00;box-shadow:0 12px 32px rgba(255,122,0,.45)}
+.btn-ghost{border:2px solid #ff7a00;color:#fff;background:rgba(255,122,0,.08)}
+.btn-ghost:hover{background:rgba(255,122,0,.22);box-shadow:0 12px 32px rgba(255,122,0,.35)}
+@keyframes dakarFluxo{to{background-position:200% 0}}
