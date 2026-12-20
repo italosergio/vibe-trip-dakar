@@ -1,4 +1,5 @@
-export const WHATSAPP_URL = 'https://w.app/zud7wd';
+export const WHATSAPP_URL = 'https://wa.me/559885063198';
+export const WHATSAPP_NUMERO = '(98) 8506-3198';
 export const INSTAGRAM_URL = 'https://www.instagram.com/vibetripdakar.bhs/';
 export const INSTAGRAM_HANDLE = '@vibetripdakar.bhs';
 
