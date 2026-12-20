@@ -244,3 +244,7 @@ h2 em, h1 em { color: var(--laranja); font-style: italic; }
 .btn-ghost{border:2px solid #ff7a00;color:#fff;background:rgba(255,122,0,.08)}
 .btn-ghost:hover{background:rgba(255,122,0,.22);box-shadow:0 12px 32px rgba(255,122,0,.35)}
 @keyframes dakarFluxo{to{background-position:200% 0}}
+
+.hero{background:#050505}
+.hero-img{filter:brightness(.48) saturate(.9) contrast(1.08)}
+.hero-veil{background:linear-gradient(180deg,rgba(0,0,0,.72),rgba(0,0,0,.28) 38%,rgba(0,0,0,.88))!important}
