@@ -8,7 +8,7 @@ export const experiencias = [
     titulo: 'Quadriciclos',
     texto:
       'Pilotar um quadri sobre a areia é a assinatura da casa: potência, vento no rosto e aquela sensação de rally em pleno Lençóis.',
-    imagem: '/images/quadriciclos-dunas-real.jpg',
+    imagem: '/images/quadriciclos-dunas-real.webp',
     alt: 'Quadriciclos vermelhos da Vibe Trip Dakar nas dunas dos Lençóis',
     cta: 'Consultar disponibilidade',
   },
@@ -17,7 +17,7 @@ export const experiencias = [
     titulo: 'Trilhas',
     texto:
       'Caminhos de areia, vegetação e rio que ligam Barreirinhas ao coração do parque — cada curva revela uma paisagem nova.',
-    imagem: '/images/quadriciclo-agua.jpg',
+    imagem: '/images/quadriciclo-agua.webp',
     alt: 'Quadriciclo atravessando área alagada em trilha dos Lençóis',
     cta: 'Consultar disponibilidade',
   },
@@ -26,7 +26,7 @@ export const experiencias = [
     titulo: 'Dunas & lagoas',
     texto:
       'Subir a duna, avistar o mar de areia e descer para o mergulho na lagoa. O clássico dos Lençóis, do jeito Vibe Trip.',
-    imagem: '/images/lagoa-azul.jpg',
+    imagem: '/images/lagoa-azul.webp',
     alt: 'Lagoa azul-turquesa cercada por dunas brancas nos Lençóis Maranhenses',
     cta: 'Consultar disponibilidade',
   },
@@ -35,7 +35,7 @@ export const experiencias = [
     titulo: 'Expedições',
     texto:
       'Para quem quer ir além: travessias e roteiros mais longos, montados sob medida para o seu grupo e o seu tempo.',
-    imagem: '/images/dunas-lagoas-aereo.jpg',
+    imagem: '/images/dunas-lagoas-aereo.webp',
     alt: 'Vista aérea infinita de dunas e lagoas dos Lençóis Maranhenses',
     cta: 'Montar minha expedição',
   },
@@ -73,14 +73,14 @@ export const vibes = [
 ];
 
 export const galeria = [
-  { src: '/images/quadriciclos-dunas-real.jpg', alt: 'Quadriciclos vermelhos da Vibe Trip Dakar nas dunas', legenda: 'Nas dunas dos Lençóis' },
-  { src: '/images/quadriciclo-agua.jpg', alt: 'Quadriciclo atravessando a água em trilha', legenda: 'Trilha com emoção' },
-  { src: '/images/quadriciclos-base.jpg', alt: 'Quadriciclos da Vibe Trip Dakar na base, à beira do rio', legenda: 'Prontos pra partir' },
-  { src: '/images/hero-quadriciclos-dunas.jpg', alt: 'Quadriciclos atravessando dunas entre lagoas nos Lençóis Maranhenses', legenda: 'Quadriciclos entre dunas e lagoas' },
-  { src: '/images/lagoa-azul.jpg', alt: 'Lagoa azul-turquesa cercada por dunas brancas', legenda: 'Lagoa azul-turquesa' },
-  { src: '/images/piloto-quadriciclo.jpg', alt: 'Piloto de capacete em quadriciclo laranja na areia', legenda: 'Piloto pronto pra trilha' },
-  { src: '/images/dunas-lagoas-aereo.jpg', alt: 'Vista aérea de dunas e lagoas dos Lençóis Maranhenses', legenda: 'Mar de dunas e lagoas' },
-  { src: '/images/por-do-sol-rio.jpg', alt: 'Pôr do sol sobre o Rio Preguiças em Barreirinhas', legenda: 'Pôr do sol no Rio Preguiças' },
+  { src: '/images/quadriciclos-dunas-real.webp', alt: 'Quadriciclos vermelhos da Vibe Trip Dakar nas dunas', legenda: 'Nas dunas dos Lençóis' },
+  { src: '/images/quadriciclo-agua.webp', alt: 'Quadriciclo atravessando a água em trilha', legenda: 'Trilha com emoção' },
+  { src: '/images/quadriciclos-base.webp', alt: 'Quadriciclos da Vibe Trip Dakar na base, à beira do rio', legenda: 'Prontos pra partir' },
+  { src: '/images/hero-quadriciclos-dunas.webp', alt: 'Quadriciclos atravessando dunas entre lagoas nos Lençóis Maranhenses', legenda: 'Quadriciclos entre dunas e lagoas' },
+  { src: '/images/lagoa-azul.webp', alt: 'Lagoa azul-turquesa cercada por dunas brancas', legenda: 'Lagoa azul-turquesa' },
+  { src: '/images/piloto-quadriciclo.webp', alt: 'Piloto de capacete em quadriciclo laranja na areia', legenda: 'Piloto pronto pra trilha' },
+  { src: '/images/dunas-lagoas-aereo.webp', alt: 'Vista aérea de dunas e lagoas dos Lençóis Maranhenses', legenda: 'Mar de dunas e lagoas' },
+  { src: '/images/por-do-sol-rio.webp', alt: 'Pôr do sol sobre o Rio Preguiças em Barreirinhas', legenda: 'Pôr do sol no Rio Preguiças' },
 ];
 
 export const passos = [

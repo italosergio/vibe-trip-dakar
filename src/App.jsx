@@ -19,7 +19,7 @@ export default function App() {
         <MonteSuaVibe />
         <section className="banner">
           <img
-            src="/images/por-do-sol-rio.jpg"
+            src="/images/por-do-sol-rio.webp"
             alt="Pôr do sol dourado sobre o Rio Preguiças, em Barreirinhas"
             loading="lazy"
           />

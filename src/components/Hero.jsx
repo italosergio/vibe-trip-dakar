@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="hero" id="topo">
       <img
         className="hero-img"
-        src="/images/hero-quadriciclos-dunas.jpg"
+        src="/images/hero-quadriciclos-dunas.webp"
         alt="Quadriciclos atravessando as dunas dos Lençóis Maranhenses entre lagoas, sob céu azul com nuvens"
       />
       <div className="hero-veil" />

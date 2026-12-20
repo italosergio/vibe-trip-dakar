@@ -11,7 +11,7 @@ export default function Sobre() {
       <div className="wrap sobre-grid">
         <figure className="sobre-foto">
           <img
-            src="/images/dunas-lagoas-aereo.jpg"
+            src="/images/dunas-lagoas-aereo.webp"
             alt="Vista aérea das dunas brancas e lagoas coloridas dos Lençóis Maranhenses"
             loading="lazy"
           />
